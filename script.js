@@ -15,7 +15,7 @@ const sendWhatsApp = text => location.href = `https://wa.me/${WHATSAPP}?text=${e
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800) };
 const data = f => Object.fromEntries(new FormData(f));
 
-$('#products').innerHTML = PRODUCTS.map(([id,n,d]) => `<article class="card product reveal"><img src="images/${id}.png" alt="Illustration: ${n}"><div><h3>${n}</h3><p>${d}</p><button class="btn" data-add="${id}">Add to cart</button></div></article>`).join('');
+$('#products').innerHTML = PRODUCTS.map(([id,n,d]) => `<article class="card product reveal"><img src="${id}.png" alt="${n}"><div><h3>${n}</h3><p>${d}</p><button class="btn" data-add="${id}">Add to cart</button></div></article>`).join('');
 $('#sectorList').innerHTML = SECTORS.map(([n,d]) => `<article class="card reveal"><h3>${n}</h3><p>${d}</p></article>`).join('');
 
 let cart = load('donga-cart', {});
