@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donga Sanitation | VIP toilets, kitchens and freezers for hire</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header><a href="#top" class="logo">Donga Sanitation</a>
+<nav><a href="#hire">Hire</a><a href="#sectors">Sectors</a><a href="#reviews">Reviews</a><a href="#enquire">Enquire</a></nav>
+<button class="btn small" id="openCart">Cart <b id="count">0</b></button></header>
+<main id="top">
+<section class="hero" data-tone="0"><div><h1>Experience luxury on-the-go</h1>
+<p>Spotless VIP and portable toilets, mobile kitchens and freezers for your event or site, delivered anywhere in South Africa.</p>
+<a class="btn" href="#hire">See hire options</a> <a class="btn ghost" href="tel:0812510380">Call us now</a></div>
+<img class="float" src="images/vip-toilet.png" alt="Illustration of a VIP mobile toilet trailer"></section>
+<section id="hire" data-tone="1"><h2>Hire options</h2><p>Add what you need and we’ll send your price on WhatsApp.</p><div class="grid" id="products"></div></section>
+<section id="sectors" data-tone="2"><h2>Sectors and logistics covered</h2><div class="grid" id="sectorList"></div>
+<div class="route"><p>We deliver anywhere in South Africa. Tell us your venue so we can include transport in your quote.</p><div class="road"><span></span></div></div></section>
+<section id="reviews" data-tone="3"><h2>Reviews</h2><div class="grid" id="reviewList"></div>
+<form id="reviewForm" class="card"><label>Your name<input name="name" required></label>
+<label>Rating<select name="stars"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label>
+<label>Your review<textarea name="text" rows="3" required></textarea></label><button class="btn">Post review</button></form></section>
+<section id="enquire" data-tone="4"><h2>Send an enquiry</h2>
+<form id="enquiry" class="card"><label>Your name<input name="name" required></label><label>Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn">Send on WhatsApp</button></form></section></main>
+<footer><a class="btn" href="tel:0812510380">Call us now: 081 251 0380</a><p><a href="mailto:magalangaholdings@gmail.com">magalangaholdings@gmail.com</a></p><p>Donga Sanitation</p></footer>
+<dialog id="cart"><button class="close" id="closeCart" aria-label="Close cart">×</button><h2>Your quote request</h2>
+<ul id="items"></ul>
+<form id="checkout"><label>Your name<input name="name" required></label>
+<label>Event location (venue, town, province)<input name="location" required></label>
+<label>Type of event<select name="type"><option>Wedding</option><option>Funeral</option><option>Festival</option><option>Event</option><option>Corporate building</option><option>Construction site</option></select></label>
+<label>Start date<input type="date" name="date" required></label><label>Number of days<input type="number" name="days" min="1" value="1" required></label>
+<label>Notes (optional)<textarea name="notes" rows="2"></textarea></label><button class="btn">Checkout on WhatsApp</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script></body></html>
